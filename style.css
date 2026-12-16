@@ -5,6 +5,7 @@
     padding: 0;
     box-sizing: border-box;
     font-family: "Roboto Condensed", sans-serif;
+    /* border: .1rem solid red; */
 }
 
 :root{
@@ -30,6 +31,7 @@ a{
 .flex{
     display: flex;
     align-items: center; 
+    flex-wrap: wrap;
 }
 
 li{
@@ -51,6 +53,13 @@ li{
     max-width: 1400px;
     margin: auto;
     padding-inline: 2rem;
+}
+
+img{
+    max-width: 100%;
+    height: auto;
+    margin:  auto;
+    display: block;
 }
 
 /* Header styling */
@@ -112,6 +121,55 @@ li{
 
 /* Section styling */
 
+.hero-section{
+    min-height: calc(100vh - 14vh);
+}
+
+.content, .image-container{
+    flex: 1;
+    flex-basis: 300px;
+}
+
+h1{
+    font-size : 5.6wh;
+    color: var(--lead);
+}
+
+h1 span {
+    color: var(--gold-finger);
+}
+
+p{
+    font-size: 1.2rem;
+    color: gray;
+    line-height: 1.8rem;
+    font-weight: 400;
+}
+
+.para{
+    margin-block: 2rem;  
+}
+
+.social-icon{
+    background: var(--hint-yellow);
+    width: 3rem;
+    aspect-ratio: 1;
+    border-radius: 1rem;
+    font-size: 1.2rem;
+    text-align: center;
+    line-height: 3rem;
+    box-shadow: 0 2px 1px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease-in-out;
+}
+
+.social-icon:hover{
+    background-color: var(--lead);
+    color: var(--pure-white);
+    
+}
+
+
+
 
 /* Footer styling */
 
@@ -129,6 +187,7 @@ li{
 
 @media screen and (max-width: 768px){
     
+    /* header styling */
     .navlist, .desktop-action{
         display: none;
     }
@@ -160,5 +219,23 @@ li{
     .mobile-menu.active{
         left: 50%;
         transform: translateX(-50%);
+    }
+
+
+    /* section styling */
+
+    h1{
+        font-size: 3.5rem;
+    }
+
+    .content{
+        padding-top: 3rem;
+    }
+    .gap-2{
+        gap:1.4rem;
+    }
+
+    .gap-4{
+        gap:10rem;
     }
 }
