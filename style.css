@@ -79,6 +79,10 @@ img {
     margin-top: .5rem;
 }
 
+.m-auto{
+    margin: auto;
+}
+
 /* Header styling */
 
 .navbar {
@@ -322,7 +326,30 @@ h4 {
     width: 25rem;
 }
 
+/* SECTION 05 STYLING */
 
+.input-container{
+    width: 43rem;
+    max-width: 100%;
+    background-image: var(--pure-white);
+    padding: .8rem;
+    box-shadow: 
+    rgba(0, 0, 0, 0.1) 0 5px 8px;
+    border-radius: 1rem;
+}
+
+input[type="email"]{
+    flex: 1;
+    height: 7vh;
+    background: transparent;
+    border: none;
+    font-size: 1.1rem;
+    padding-left: 1rem;
+}
+
+input[type="enail"]:focus{
+    outline:none;
+}
 
 
 /* Footer styling */
@@ -406,5 +433,7 @@ h4 {
     .app-container .content h2{
         font-size: 3.5rem;
     }
+
+    
 
 }
