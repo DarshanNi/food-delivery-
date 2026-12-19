@@ -336,6 +336,7 @@ h4 {
     box-shadow: 
     rgba(0, 0, 0, 0.1) 0 5px 8px;
     border-radius: 1rem;
+    margin: 4rem auto 0 auto;
 }
 
 input[type="email"]{
@@ -352,9 +353,15 @@ input[type="enail"]:focus{
 }
 
 
+
+
 /* Footer styling */
 
-
+.footer-container{
+    margin-top: 10rem;
+    padding-block:4rem;
+    background: var(--hint-yellow);
+}
 
 
 
