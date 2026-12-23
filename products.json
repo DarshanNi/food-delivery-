@@ -1,0 +1,38 @@
+[
+    {
+        "id" : 1,
+        "name": "Bouble Beef Burger",
+        "price": "$25.9",
+        "image":"images/burger.png"
+    },
+    {
+        "id" : 2,
+        "name": "Pizza",
+        "price": "$7.1",
+        "image":"images/pizza.png"
+    },
+    {
+        "id" : 3,
+        "name": "Spring Roll",
+        "price": "$5.00",
+        "image":"images/spring-roll.png"
+    },
+    {
+        "id" : 4,
+        "name": "Fried Chicken",
+        "price": "$18.4",
+        "image":"images/fried-chicken.png"
+    },
+    {
+        "id" : 5,
+        "name": "Fried Chicken",
+        "price": "$18.50",
+        "image":"images/fried-chicken.png"
+    },
+    {
+        "id" : 6,
+        "name": "Spaghetti",
+        "price": "$9.5",
+        "image":"images/spaghetti.png"
+    }
+]

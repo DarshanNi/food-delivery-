@@ -272,6 +272,7 @@ h4 {
     z-index: 5;
     box-shadow: 
     rgba(0, 0, 0, 0.1) -10px -10px 20px;
+    transition: all .3 ease-in-out;
 }
 
 .cart-tab-active{
@@ -319,8 +320,16 @@ h4 {
     align-items: center;
     gap: 1rem;
     padding: .7rem 1 rem ;
+    transition: all .5s ease-in-out;
 }
 
+.item.slide-out{
+    transform: translateX(50%);
+}
+
+.item .detail{
+    flex: 2;
+}
 .cart-list .item:nth-child(even){
     background: var(--eye-ball);
 }
@@ -508,12 +517,11 @@ input[type="enail"]:focus{
 @media screen and (max-width: 768px) {
 
     /* header styling */
-    .navlist,
-    .desktop-action {
+    .navlist{
         display: none;
     }
 
-    .desktop-action .hamburger {
+    .desktop-action .hamburger{
         display: block;
     }
 
@@ -537,7 +545,7 @@ input[type="enail"]:focus{
         transition: all 0.5s ease-in-out;
     }
 
-    .mobile-menu.active {
+    .mobile-menu-active {
         left: 50%;
         transform: translateX(-50%);
     }
@@ -572,7 +580,4 @@ input[type="enail"]:focus{
     .app-container .content h2{
         font-size: 3.5rem;
     }
-
-    
-
 }
